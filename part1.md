@@ -30,7 +30,7 @@ https://www.python.org/
 
 # 補足
 もし、機械学習や高度な計算を行いたいという場合は、Anacondaと呼ばれるpythonのライブラリーがたくさん入ったやつをインストールすることをお勧めします  
-windowsであれば、https://www.continuum.io/downloads　にてインストーラーをダウンロードし、インストール  
+windowsであれば、https://www.continuum.io/downloadsにてインストーラーをダウンロードし、インストール  
 (pathの設定の仕方は自分で調べてね)  
 
 # pythonの実行
