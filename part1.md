@@ -39,7 +39,7 @@ windowsであれば、https://www.continuum.io/downloads　にてインストー
 すると以下のような画面になるので、「print("Hello World")」と入力してください  
 ![python1-3](img/python1-3.jpg "python1-3")  
 すると以下のようになると思います。  
-![python1-4](img/python1-4.jpg "python1-4")  
+![python1-4](img/python1-4.JPG "python1-4")  
 おめでとうございます!pythonのプログラムを実行することに成功しました!  
 次回からpythonについて詳しく解説していきたいと思います。  
 お疲れ様でした!  
