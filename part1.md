@@ -23,9 +23,9 @@
 #pythonのインストール方法
 https://www.python.org/  
 1.上記のサイトに行き、Downloadsをクリック  
-![python1-1](img/python1-1.jpg"python1-1")
+![python1-1](img/python1-1.jpg "python1-1")  
 2.「Download Python 3.6.1」と「Download Python 2.7.13」という項目があるので、「Download　python 3.x」の方をクリックし、インストーラーをダウンロード  
-![python1-2](img/python1-2.jpg"python1-2")
+![python1-2](img/python1-2.jpg "python1-2")  
 3.ダウンロードが完了したら、インストーラーを実行し、インストールする(注意としては、pathの自動設定にチェックを入れることを忘れずに)  
 
 # 補足
@@ -37,9 +37,9 @@ windowsであれば、https://www.continuum.io/downloads　にてインストー
 まずはコマンドプロンプトを起動します(WindowsキーとRを同時に押し、cmdと入力して実行すると起動します)  
 「python」と入力して、エンターキーを押してください  
 すると以下のような画面になるので、「print("Hello World")」と入力してください  
-![python1-3](img/python1-3.jpg"python1-3")
-すると以下のようになると思います。　　
-![python1-4](img/python1-4.jpg"python1-4")
+![python1-3](img/python1-3.jpg "python1-3")  
+すると以下のようになると思います。  
+![python1-4](img/python1-4.jpg "python1-4")  
 おめでとうございます!pythonのプログラムを実行することに成功しました!  
 次回からpythonについて詳しく解説していきたいと思います。  
 お疲れ様でした!  
